@@ -74,14 +74,14 @@
 
 <h2 align="center">⚡ Stats ⚡</h2>
 
-<!-- Tip: if github-readme-stats.vercel.app is temporarily rate-limited, you can swap the base host to github-readme-stats-salesp07.vercel.app -->
+<!-- Switched to working stats mirror (github-readme-stats-salesp07.vercel.app) -->
 <div align="center">
   <img width="395" src="https://streak-stats.demolab.com?user=LongThanh2005&background=0D1117&border=1E293B&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&border_radius=10" alt="GitHub Streak Stats" />
-  <img width="395" src="https://github-readme-stats.vercel.app/api?username=LongThanh2005&count_private=true&show_icons=true&border_radius=10&bg_color=0D1117&border_color=1E293B&title_color=14B8A6&icon_color=14B8A6&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats" />
+  <img width="395" src="https://github-readme-stats-salesp07.vercel.app/api?username=LongThanh2005&count_private=true&show_icons=true&border_radius=10&bg_color=0D1117&border_color=1E293B&title_color=14B8A6&icon_color=14B8A6&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="335" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LongThanh2005&layout=compact&langs_count=8&border_radius=10&bg_color=0D1117&border_color=1E293B&title_color=14B8A6&text_color=E2E8F0&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
+  <img width="335" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=LongThanh2005&layout=compact&langs_count=8&border_radius=10&bg_color=0D1117&border_color=1E293B&title_color=14B8A6&text_color=E2E8F0&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
 </div>
